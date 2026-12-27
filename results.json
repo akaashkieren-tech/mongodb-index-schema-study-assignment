@@ -1,0 +1,286 @@
+{
+ "env": {
+  "mongodb": "8.0.23",
+  "pymongo": "4.20.2",
+  "python": "3.12.3",
+  "cpus": 1
+ },
+ "index": [
+  {
+   "n": 10000,
+   "index": "none",
+   "q": "Q1",
+   "median": 3.0755954999932555,
+   "p95": 3.3547920000103204,
+   "docs_examined": 10000,
+   "index_mb": 0.00390625
+  },
+  {
+   "n": 10000,
+   "index": "none",
+   "q": "Q2",
+   "median": 3.6070660000007138,
+   "p95": 5.334586000003583,
+   "docs_examined": 10000,
+   "index_mb": 0.00390625
+  },
+  {
+   "n": 10000,
+   "index": "single",
+   "q": "Q1",
+   "median": 0.505227000004993,
+   "p95": 0.6065839999962463,
+   "docs_examined": 18.3,
+   "index_mb": 0.265625
+  },
+  {
+   "n": 10000,
+   "index": "single",
+   "q": "Q2",
+   "median": 0.8567465000055563,
+   "p95": 0.9543299999847932,
+   "docs_examined": 191.3,
+   "index_mb": 0.265625
+  },
+  {
+   "n": 10000,
+   "index": "compound",
+   "q": "Q1",
+   "median": 0.4391409999868756,
+   "p95": 0.5378689999986364,
+   "docs_examined": 10,
+   "index_mb": 0.2734375
+  },
+  {
+   "n": 10000,
+   "index": "compound",
+   "q": "Q2",
+   "median": 0.6293625000068914,
+   "p95": 0.7361209999885432,
+   "docs_examined": 38.65,
+   "index_mb": 0.2734375
+  },
+  {
+   "n": 100000,
+   "index": "none",
+   "q": "Q1",
+   "median": 28.15195450000374,
+   "p95": 35.17522299998177,
+   "docs_examined": 100000,
+   "index_mb": 0.90234375
+  },
+  {
+   "n": 100000,
+   "index": "none",
+   "q": "Q2",
+   "median": 32.34966349998558,
+   "p95": 51.83056900000338,
+   "docs_examined": 100000,
+   "index_mb": 0.90234375
+  },
+  {
+   "n": 100000,
+   "index": "single",
+   "q": "Q1",
+   "median": 0.37592850000578437,
+   "p95": 0.4825260000131948,
+   "docs_examined": 18.9,
+   "index_mb": 3.0625
+  },
+  {
+   "n": 100000,
+   "index": "single",
+   "q": "Q2",
+   "median": 0.9166620000087278,
+   "p95": 1.026295999992044,
+   "docs_examined": 245,
+   "index_mb": 3.0625
+  },
+  {
+   "n": 100000,
+   "index": "compound",
+   "q": "Q1",
+   "median": 0.30537750001258246,
+   "p95": 0.397923999997829,
+   "docs_examined": 10,
+   "index_mb": 3.21875
+  },
+  {
+   "n": 100000,
+   "index": "compound",
+   "q": "Q2",
+   "median": 0.5287204999859796,
+   "p95": 0.6109219999927973,
+   "docs_examined": 50,
+   "index_mb": 3.21875
+  },
+  {
+   "n": 500000,
+   "index": "none",
+   "q": "Q1",
+   "median": 141.36629049998817,
+   "p95": 173.5963609999942,
+   "docs_examined": 500000,
+   "index_mb": 5.125
+  },
+  {
+   "n": 500000,
+   "index": "none",
+   "q": "Q2",
+   "median": 158.94044600000257,
+   "p95": 181.2233459999959,
+   "docs_examined": 500000,
+   "index_mb": 5.125
+  },
+  {
+   "n": 500000,
+   "index": "single",
+   "q": "Q1",
+   "median": 0.845288500002539,
+   "p95": 1.1542379999980312,
+   "docs_examined": 19.9,
+   "index_mb": 15.0234375
+  },
+  {
+   "n": 500000,
+   "index": "single",
+   "q": "Q2",
+   "median": 1.5171600000059016,
+   "p95": 1.7754259999946953,
+   "docs_examined": 239.8,
+   "index_mb": 15.0234375
+  },
+  {
+   "n": 500000,
+   "index": "compound",
+   "q": "Q1",
+   "median": 0.5112015000179326,
+   "p95": 0.6514810000055604,
+   "docs_examined": 10,
+   "index_mb": 17.41015625
+  },
+  {
+   "n": 500000,
+   "index": "compound",
+   "q": "Q2",
+   "median": 0.9027540000090539,
+   "p95": 1.1124670000128845,
+   "docs_examined": 50,
+   "index_mb": 17.41015625
+  }
+ ],
+ "write": {
+  "none": {
+   "mean": 158980.92426575202,
+   "sd": 30300.634500654593
+  },
+  "single": {
+   "mean": 91276.76004925696,
+   "sd": 10986.259185755658
+  },
+  "compound": {
+   "mean": 79160.4940230361,
+   "sd": 5198.271553358312
+  }
+ },
+ "valid": {
+  "throughput": {
+   "off": {
+    "mean": 167477.49288581253,
+    "sd": 36669.44361511767
+   },
+   "on": {
+    "mean": 133607.11346078743,
+    "sd": 17963.768284805054
+   }
+  },
+  "rejected": {
+   "missing field": {
+    "off": false,
+    "on": true
+   },
+   "wrong type": {
+    "off": false,
+    "on": true
+   },
+   "unknown status": {
+    "off": false,
+    "on": true
+   },
+   "negative total": {
+    "off": false,
+    "on": true
+   },
+   "empty item list": {
+    "off": false,
+    "on": true
+   },
+   "zero quantity": {
+    "off": false,
+    "on": true
+   },
+   "wrong total (cross-field)": {
+    "off": false,
+    "on": false
+   }
+  }
+ },
+ "schema": {
+  "embedded": {
+   "median": 0.11873699999398468,
+   "p95": 0.19613400002072012,
+   "data_mb": 22.508822441101074,
+   "index_mb": 1.03125
+  },
+  "referenced": {
+   "median": 0.354025000007141,
+   "p95": 0.4476419999832615,
+   "data_mb": 29.36472988128662,
+   "index_mb": 4.86328125
+  }
+ },
+ "rbac": {
+  "latency": {
+   "off": {
+    "mean": 0.14500470000200494,
+    "sd": 0.019982318943501026
+   },
+   "on": {
+    "mean": 0.13902639998377708,
+    "sd": 0.010762206387384537
+   }
+  },
+  "matrix": {
+   "read orders": {
+    "anonymous": "deny",
+    "analyst": "allow",
+    "clerk": "allow"
+   },
+   "insert order": {
+    "anonymous": "deny",
+    "analyst": "deny",
+    "clerk": "allow"
+   },
+   "update order": {
+    "anonymous": "deny",
+    "analyst": "deny",
+    "clerk": "allow"
+   },
+   "delete order": {
+    "anonymous": "deny",
+    "analyst": "deny",
+    "clerk": "deny"
+   },
+   "read other collection": {
+    "anonymous": "deny",
+    "analyst": "deny",
+    "clerk": "deny"
+   },
+   "drop collection": {
+    "anonymous": "deny",
+    "analyst": "deny",
+    "clerk": "deny"
+   }
+  }
+ }
+}
